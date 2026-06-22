@@ -29,7 +29,7 @@ Download the repository, navigate into it and run the following make command.
     make PLATFORM=linux
 ```
 
-The result binary (crashing-not-allowed\[version\]) will be in the root folder and all other files generated during build in the build folder. The binary needs to be in the same folder as assets folder.
+The result binary (crashing-not-allowed) will be in the root folder and all other files generated during build in the build folder. The binary needs to be in the same folder as assets folder.
 
 ```bash
     ./crashing-not-allowed
@@ -55,10 +55,10 @@ The result binary (crashing-not-allowed\[version\]) will be in the root folder a
     make PLATFORM=windows
 ```
 
-The result binary (crashing-not-allowed_\[version\].exe) will be in the root folder and all other files generated during build in the build folder. The binary needs to be in the same folder as assets folder.
+The result binary (crashing-not-allowed.exe) will be in the root folder and all other files generated during build in the build folder. The binary needs to be in the same folder as assets folder.
 
 ```bash
-    crashing-not-allowed.exe
+    ./crashing-not-allowed.exe
 ```
 
 To delete build files make clean can be used
